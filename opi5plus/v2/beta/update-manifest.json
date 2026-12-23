@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0.2-rc3",
+  "channel": "beta",
+  "arch": "linux-arm64",
+  "released_at": "2026-12-23T20:54:14Z",
+  "release_notes": "RC3 预发布版。按住跟踪键时，原目标丢失或换号可自动选择新的合格目标。优化画面、按键读取超时后的恢复，保留松键和断线保护。包含官方公告。请先暂停任务，安装会重启管理和串口服务，完成后刷新页面。尚待新卡实板验收。",
+  "files": [
+    {
+      "path": "bin/aiyolo-ctl",
+      "sha256": "57886958e6ed2cc3b0bc9bce033265daaf6afe28b1461b0756b0f1f7a0139672",
+      "size": 7012595,
+      "mode": "0755",
+      "service": "aiyolo-control",
+      "url": "blobs/57886958e6ed2cc3b0bc9bce033265daaf6afe28b1461b0756b0f1f7a0139672.gz",
+      "compression": "gzip",
+      "compressed_size": 2809396,
+      "patches": [
+        {
+          "from_sha256": "131c2b728a9965156d898142a84f6e0a7d3792e5c24c74588d1a59d27f22a9c6",
+          "format": "chunk_delta_v1",
+          "url": "patches/131c2b728a99_to_57886958e6ed.cdelta",
+          "size": 2000803,
+          "patch_sha256": "8cf65269008ec446a90973a4ad5a0cd4f10098e3a22a1ea2d6f35951fe85b955"
+        }
+      ]
+    },
+    {
+      "path": "bin/aiyolo-helper",
+      "sha256": "89063c0048db680ecf3ffb06c461617ec7ac8b1cba53224c5adf799bb1f8d54b",
+      "size": 2852760,
+      "mode": "0755",
+      "service": "aiyolo-control",
+      "url": "blobs/89063c0048db680ecf3ffb06c461617ec7ac8b1cba53224c5adf799bb1f8d54b.gz",
+      "compression": "gzip",
+      "compressed_size": 960346,
+      "patches": []
+    },
+    {
+      "path": "bin/aiyolo-mtkmbox",
+      "sha256": "12199820fc5cb28e8898f39e8aaadd406793d364dcb222405ce2d4d568ddaeb0",
+      "size": 199784,
+      "mode": "0755",
+      "service": "aiyolo-mtkmbox",
+      "url": "blobs/12199820fc5cb28e8898f39e8aaadd406793d364dcb222405ce2d4d568ddaeb0.gz",
+      "compression": "gzip",
+      "compressed_size": 89640,
+      "patches": []
+    },
+    {
+      "path": "bin/aiyolo-vision",
+      "sha256": "c43401645c6dc7a19db40cbb4ccb4571414f2b85f5c65e2c2841ff2b520c619b",
+      "size": 527872,
+      "mode": "0755",
+      "service": "aiyolo-vision",
+      "url": "blobs/c43401645c6dc7a19db40cbb4ccb4571414f2b85f5c65e2c2841ff2b520c619b.gz",
+      "compression": "gzip",
+      "compressed_size": 248632,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/PersonalCurve-COTfvhYM.css",
+      "sha256": "8a0ea5cbae319bbb51ca6dc2ba420750686fcba3cc6834a83044b78c81bc94a6",
+      "size": 5874,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/8a0ea5cbae319bbb51ca6dc2ba420750686fcba3cc6834a83044b78c81bc94a6.gz",
+      "compression": "gzip",
+      "compressed_size": 1731,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/PersonalCurve-TiUiioZV.js",
+      "sha256": "e3e7d1d58b75f03ea97daf15641203464524c40d66a6f7d944c017ae7155ad14",
+      "size": 102461,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/e3e7d1d58b75f03ea97daf15641203464524c40d66a6f7d944c017ae7155ad14.gz",
+      "compression": "gzip",
+      "compressed_size": 40944,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/index-CKCc9hcX.js",
+      "sha256": "9a143a50d37139900846d7657e38baea652db2036e81105b06fe1d186dd3572f",
+      "size": 270976,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/9a143a50d37139900846d7657e38baea652db2036e81105b06fe1d186dd3572f.gz",
+      "compression": "gzip",
+      "compressed_size": 88184,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/index-Cf671EOp.css",
+      "sha256": "9788423a59cc4dfde922edeb3d178862b621f05d1af923b60bb2180795c2a7ff",
+      "size": 29115,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/9788423a59cc4dfde922edeb3d178862b621f05d1af923b60bb2180795c2a7ff.gz",
+      "compression": "gzip",
+      "compressed_size": 7100,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/track-8pMNagBE.css",
+      "sha256": "8ca81df617d8d4622306c48fbedd90475e699c35a2b07df9493113cc1dfd3a13",
+      "size": 4776,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/8ca81df617d8d4622306c48fbedd90475e699c35a2b07df9493113cc1dfd3a13.gz",
+      "compression": "gzip",
+      "compressed_size": 1774,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/track-CnUsQiHB.js",
+      "sha256": "58286dcb136f595f2f44549c032717a3c6d71b73ac0df6f8ac4f6d5e11d70e52",
+      "size": 497649,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/58286dcb136f595f2f44549c032717a3c6d71b73ac0df6f8ac4f6d5e11d70e52.gz",
+      "compression": "gzip",
+      "compressed_size": 127361,
+      "patches": []
+    },
+    {
+      "path": "web/dist/index.html",
+      "sha256": "cf5115a95aab690943bb298114024d8de0064a4ab2d280ec916fe7d2eaa824eb",
+      "size": 686,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/cf5115a95aab690943bb298114024d8de0064a4ab2d280ec916fe7d2eaa824eb.gz",
+      "compression": "gzip",
+      "compressed_size": 405,
+      "patches": []
+    },
+    {
+      "path": "web/dist/mt-logo.png",
+      "sha256": "128a20323f82278fba8fe2e0c331cfeb696997a66ce147073a035a823582f6fd",
+      "size": 398677,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/128a20323f82278fba8fe2e0c331cfeb696997a66ce147073a035a823582f6fd.gz",
+      "compression": "gzip",
+      "compressed_size": 373235,
+      "patches": []
+    },
+    {
+      "path": "web/dist/three-license.txt",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "size": 1081,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601.gz",
+      "compression": "gzip",
+      "compressed_size": 662,
+      "patches": []
+    },
+    {
+      "path": "web/dist/track.html",
+      "sha256": "0559168fac6498f2d1345aee62c21a1b9735ec04d1758081c93d85b60665cbbe",
+      "size": 2636,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/0559168fac6498f2d1345aee62c21a1b9735ec04d1758081c93d85b60665cbbe.gz",
+      "compression": "gzip",
+      "compressed_size": 1368,
+      "patches": []
+    }
+  ],
+  "target": "mtkmbox-opi5plus-bookworm-v2",
+  "signature_alg": "ed25519",
+  "signature": "efbd5a67753b75076335d0f0568ab0f8f1291ab3480e44554536e8987eb0e91aec6e46e9070f1568b258d921ffd6db2162b5c784e26bace067f278fad669530c"
+}

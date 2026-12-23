@@ -14,17 +14,16 @@
   <h1>MTKMBOX 算力盒子</h1>
   <p>Orange Pi 5 Plus 4GB · 推荐配合 Mt血手真透传盒子使用</p>
   <div class="card">
-    <strong>v1.0.0-rc2 统一版镜像 · 预发布</strong>
-    <p>从 RC1 升级需重新烧卡。请先备份重要数据，建议使用备用卡。RC2 尚待实板验收。</p>
-    <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.0-rc2">下载镜像并查看校验值</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota#首次使用">首次使用说明</a></p>
+    <strong>v1.0.2-rc3 统一版镜像 · 预发布</strong>
+    <p>新卡已包含本次全部更新。尚待新卡实板验收。烧录会清空目标卡，建议先备份并使用备用卡。</p>
+    <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.2-rc3/MTKMBOX-OrangePi5Plus-Bookworm-1.0.2-rc3.zip">下载 RC3 镜像（约 881 MiB）</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.2-rc3">发布说明与校验值</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota#首次使用">首次使用说明</a></p>
   </div>
-  <h2>应用更新 · v1.0.1</h2>
-  <p>新增官方公告。RC2 用户可在线安装，预计下载 2.93 MiB。安装会重启管理服务，完成后请刷新网页。</p>
-  <p>RC2 已内置更新地址和验签公钥。在设备管理页打开“网络与系统 → 系统 → 软件更新”，点击“检查更新”。</p>
-  <details class="card">
-    <summary>维护人员参考</summary>
-    <p>RC2 独立通道<br><code>opi5plus/v2/stable/update-manifest.json</code></p>
-    <p>RC1 的旧更新通道已停用，升级需重新烧卡。</p>
-  </details>
+  <h2>RC3 更新日志</h2>
+  <p>按住跟踪键时，原目标消失或换号后可自动选择合格目标。没有目标时等待，松开即停。短时读取超时后会重新核实按键状态。已包含 v1.0.1 官方公告功能。</p>
+  <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.2-rc3/CHANGELOG.txt">完整更新日志</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.2-rc3/START-HERE.txt">快速上手</a></p>
+  <h2>已有设备</h2>
+  <p>RC3 使用独立的预发布更新通道。RC2 和 v1.0.1 设备继续使用原有稳定通道，不会自动切换到 RC3。若要体验本版，建议使用备用卡烧录，保留原卡。</p>
+  <p>RC1 需要重新烧卡。请保留旧卡或先备份模型和配置。</p>
+  <p>镜像已内置验签公钥，后续可在“网络与系统 → 系统 → 软件更新”中检查更新。</p>
 </body>
 </html>

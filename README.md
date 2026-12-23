@@ -4,19 +4,21 @@
 
 ## 下载系统镜像
 
-**[下载 v1.0.0-rc2 客户镜像 ZIP（约 881 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.0-rc2/MTKMBOX-OrangePi5Plus-Bookworm-1.0.0-rc2.zip)**　·　[查看发布说明](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.0-rc2)　·　[全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
+**[下载 v1.0.2-rc3 客户镜像 ZIP（约 881 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.2-rc3/MTKMBOX-OrangePi5Plus-Bookworm-1.0.2-rc3.zip)**　·　[发布说明](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.2-rc3)　·　[更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.2-rc3/CHANGELOG.txt)　·　[全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
 
-> **RC1 用户升级至 RC2 需要重新烧卡。** 旧卡中的模型、规则与设置不会自动迁移，请先备份重要文件。可随时下载 [RC1 历史版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.0-rc1)。
+> 新卡已包含本次更新。RC3 为预发布版，已完成镜像和隔离环境检查，尚待新卡实板验收。
 >
-> 当前为预发布版。已完成镜像校验和隔离环境启动检查，尚未完成新卡实板验收。请使用备用 microSD 卡，保留原来的系统卡。
+> RC3 使用独立的预发布更新通道。RC2 和 v1.0.1 设备继续使用原有稳定通道，不会自动切换到 RC3。若要体验本版，建议使用备用卡烧录，保留原卡。
+>
+> 从 RC1 升级需要重新烧卡。烧录前请备份重要文件。历史镜像可从 [RC2](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.0-rc2) 和 [RC1](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.0-rc1) 下载。
 
-下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.0-rc2.zip`。GitHub 的绿色 **Code** 按钮和 **Source code** 附件只提供本仓库文件，无法用于烧卡。
+下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.2-rc3.zip`。GitHub 自动生成的 Source code 包不能烧卡。
 
 | 项目 | 说明 |
 | --- | --- |
 | 系统 | Orange Pi Debian 12 Bookworm Server 1.2.2，Linux 6.1.99，ARM64 |
 | 存储卡 | 建议使用 32 GB microSD 卡 |
-| 解压内容 | 系统镜像 `.img`、快速上手说明 `START-HERE.txt`、镜像校验值 `IMAGE-SHA256.txt` |
+| 解压内容 | 系统镜像 `.img`、快速上手说明 `START-HERE.txt`、更新日志 `CHANGELOG.txt`、镜像校验值 `IMAGE-SHA256.txt` |
 | 模型 | 未预装模型。可导入适配 RK3588 的 `.rknn`，或在板端转换可信来源的 `.pt` 和 `.onnx` |
 
 ## 首次使用
@@ -30,7 +32,14 @@
 
 管理页使用 HTTP，请仅在可信局域网中配对和管理，不要将管理端口映射到公网。
 
-## RC2 使用提示
+## RC3 更新日志
+
+- **按住可换目标**　优先跟踪当前目标。原目标消失、换号或不再符合规则时，自动选择离检测区域中心最近的合格目标。无目标时等待，松键即停。
+- **筛选条件继续生效**　新目标仍需满足类别、置信度、范围、目标数和连续确认帧数。同一次按住内换目标无需再等冷却。若只想跟踪某一类，请指定类别并先试运行。
+- **短时中断恢复**　同一视频源短暂停顿后等待有效新帧。按键读取超时后，核实仍是同一次按住才恢复。真实断线、按键冲突或切换模型后仍需松开重按。转圈测试在写入前再次检查执行权限。
+- **内置 v1.0.1 的官方公告功能**　登录后可从铃铛查看已发布的适用公告，支持本次不再提醒。新卡不需要先在线升级。
+
+## 使用提示
 
 - 在“模型库”选择兼容的 RKNN v6 模型后，等待系统识别输入尺寸和 6 或 9 输出布局。核对类别顺序，再点“试跑并切换”。已适配的 RKNN 可直接导入。
 - 需要本地 AI Agent 连接时，在“网络与系统 → 系统 → SSH 远程访问”初始化。仅提交公钥，核对指纹后用实体按键确认。授权可撤销。请勿将配对指引、密码或私钥发给他人。
@@ -43,7 +52,7 @@
 
 ### v1.0.1 · 官方公告
 
-已安装 RC2 的用户可直接在线升级，预计下载 **2.93 MiB**。安装会重启管理服务，建议暂停任务再操作。升级完成后刷新网页，必要时重新登录。首次烧卡仍使用上面的 RC2 镜像。
+RC3 已包含此功能。
 
 - 登录后可查看官方公告。勾选“本次公告不再提醒”并关闭，当前浏览器会记住选择。后续内容更新时会重新提示。点击顶部铃铛可再次查看。
 - 设备从固定站点读取签名公告，断网时仍可使用本地管理页。请求不会携带模型、规则、登录凭据或设备编号。托管方能看到公网出口 IP。
@@ -57,13 +66,13 @@
 压缩包 ZIP 的 SHA-256
 
 ```text
-71185c859494289af11afd69897099d9c678c3c36ab058fda8f62efa685ac980
+8353a606bb471a3e84e544521ae7fec51a40e158cec5b20c76ede3d5962ffa51
 ```
 
 解压后 IMG 的 SHA-256
 
 ```text
-b10d94421dc2f6cf7552792171322ef242c440779dc683177454a0ef4680665e
+2811f8dd2b523d1c96e22a806c013cb784fba565e732d7764d7d6c532e700003
 ```
 
 </details>
@@ -77,10 +86,12 @@ b10d94421dc2f6cf7552792171322ef242c440779dc683177454a0ef4680665e
 750a61fd78eaee54cedefadec156166b62059176b0a37eb2eba115e3abaf493e
 ```
 
-| RC2 应用通道 | 清单 |
+| 应用通道 | 清单 |
 | --- | --- |
-| GitHub Pages 主源 | [opi5plus/v2/stable/update-manifest.json](https://mtkmbox-mtbloody.github.io/aiyolo-ota/opi5plus/v2/stable/update-manifest.json) |
-| Cloudflare Pages 镜像 | [opi5plus/v2/stable/update-manifest.json](https://aiyolo-ota.pages.dev/opi5plus/v2/stable/update-manifest.json) |
+| RC2 稳定版 · GitHub Pages 主源 | [opi5plus/v2/stable/update-manifest.json](https://mtkmbox-mtbloody.github.io/aiyolo-ota/opi5plus/v2/stable/update-manifest.json) |
+| RC2 稳定版 · Cloudflare Pages 镜像 | [opi5plus/v2/stable/update-manifest.json](https://aiyolo-ota.pages.dev/opi5plus/v2/stable/update-manifest.json) |
+| RC3 预发布版 · GitHub Pages 主源 | [opi5plus/v2/beta/update-manifest.json](https://mtkmbox-mtbloody.github.io/aiyolo-ota/opi5plus/v2/beta/update-manifest.json) |
+| RC3 预发布版 · Cloudflare Pages 镜像 | [opi5plus/v2/beta/update-manifest.json](https://aiyolo-ota.pages.dev/opi5plus/v2/beta/update-manifest.json) |
 
 清单使用相对路径引用 `blobs/*.gz` 和可选的 `patches/*.cdelta`。两个站点可以共用同一份签名清单。
 
