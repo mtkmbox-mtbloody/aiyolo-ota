@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0.0-rc2",
+  "channel": "stable",
+  "arch": "linux-arm64",
+  "released_at": "2026-12-23T19:09:28Z",
+  "release_notes": "Orange Pi 5 Plus 统一版 RC2 初始基线",
+  "files": [
+    {
+      "path": "bin/aiyolo-ctl",
+      "sha256": "ad836fc7dc90a514ce747937a5c8700721d64a290a2985909069846d78210c63",
+      "size": 6553843,
+      "mode": "0755",
+      "service": "aiyolo-control",
+      "url": "blobs/ad836fc7dc90a514ce747937a5c8700721d64a290a2985909069846d78210c63.gz",
+      "compression": "gzip",
+      "compressed_size": 2637368,
+      "patches": []
+    },
+    {
+      "path": "bin/aiyolo-helper",
+      "sha256": "89063c0048db680ecf3ffb06c461617ec7ac8b1cba53224c5adf799bb1f8d54b",
+      "size": 2852760,
+      "mode": "0755",
+      "service": "aiyolo-control",
+      "url": "blobs/89063c0048db680ecf3ffb06c461617ec7ac8b1cba53224c5adf799bb1f8d54b.gz",
+      "compression": "gzip",
+      "compressed_size": 960346,
+      "patches": []
+    },
+    {
+      "path": "bin/aiyolo-mtkmbox",
+      "sha256": "89247120f0c2f2b88d93f6aa7f7d14c8b9e9abf92b28ca6e79d91e5ecee03528",
+      "size": 199784,
+      "mode": "0755",
+      "service": "aiyolo-mtkmbox",
+      "url": "blobs/89247120f0c2f2b88d93f6aa7f7d14c8b9e9abf92b28ca6e79d91e5ecee03528.gz",
+      "compression": "gzip",
+      "compressed_size": 89524,
+      "patches": []
+    },
+    {
+      "path": "bin/aiyolo-vision",
+      "sha256": "c43401645c6dc7a19db40cbb4ccb4571414f2b85f5c65e2c2841ff2b520c619b",
+      "size": 527872,
+      "mode": "0755",
+      "service": "aiyolo-vision",
+      "url": "blobs/c43401645c6dc7a19db40cbb4ccb4571414f2b85f5c65e2c2841ff2b520c619b.gz",
+      "compression": "gzip",
+      "compressed_size": 248632,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/PersonalCurve-BT4BEUeu.js",
+      "sha256": "bd6fbc53a3d9d1510c47f98f8b9777fe5be614421b83e4243c9846dc4a6083f9",
+      "size": 99223,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/bd6fbc53a3d9d1510c47f98f8b9777fe5be614421b83e4243c9846dc4a6083f9.gz",
+      "compression": "gzip",
+      "compressed_size": 39630,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/PersonalCurve-COTfvhYM.css",
+      "sha256": "8a0ea5cbae319bbb51ca6dc2ba420750686fcba3cc6834a83044b78c81bc94a6",
+      "size": 5874,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/8a0ea5cbae319bbb51ca6dc2ba420750686fcba3cc6834a83044b78c81bc94a6.gz",
+      "compression": "gzip",
+      "compressed_size": 1731,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/index-BiAME95-.css",
+      "sha256": "3a236f219ba537950c22e57f0b938bc1411eaf101d4b95e779fcf2325b22b965",
+      "size": 27076,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/3a236f219ba537950c22e57f0b938bc1411eaf101d4b95e779fcf2325b22b965.gz",
+      "compression": "gzip",
+      "compressed_size": 6689,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/index-BqbM9_FM.js",
+      "sha256": "72dfc6cacb886ae66e4c15cc55d030e52a4ef83d803199e3b580ded4e67850d7",
+      "size": 267546,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/72dfc6cacb886ae66e4c15cc55d030e52a4ef83d803199e3b580ded4e67850d7.gz",
+      "compression": "gzip",
+      "compressed_size": 87047,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/track-8pMNagBE.css",
+      "sha256": "8ca81df617d8d4622306c48fbedd90475e699c35a2b07df9493113cc1dfd3a13",
+      "size": 4776,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/8ca81df617d8d4622306c48fbedd90475e699c35a2b07df9493113cc1dfd3a13.gz",
+      "compression": "gzip",
+      "compressed_size": 1774,
+      "patches": []
+    },
+    {
+      "path": "web/dist/assets/track-D0MjU_iH.js",
+      "sha256": "9598e7a53f6f55cf926fb4137dc277923c81a9cdac531c3495fc80599871e516",
+      "size": 497649,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/9598e7a53f6f55cf926fb4137dc277923c81a9cdac531c3495fc80599871e516.gz",
+      "compression": "gzip",
+      "compressed_size": 127361,
+      "patches": []
+    },
+    {
+      "path": "web/dist/index.html",
+      "sha256": "65ceee48525e80102d4b0058fe82ae23e4c0b71a13eb30429263dd57c2cadafc",
+      "size": 686,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/65ceee48525e80102d4b0058fe82ae23e4c0b71a13eb30429263dd57c2cadafc.gz",
+      "compression": "gzip",
+      "compressed_size": 408,
+      "patches": []
+    },
+    {
+      "path": "web/dist/mt-logo.png",
+      "sha256": "128a20323f82278fba8fe2e0c331cfeb696997a66ce147073a035a823582f6fd",
+      "size": 398677,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/128a20323f82278fba8fe2e0c331cfeb696997a66ce147073a035a823582f6fd.gz",
+      "compression": "gzip",
+      "compressed_size": 373235,
+      "patches": []
+    },
+    {
+      "path": "web/dist/three-license.txt",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "size": 1081,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601.gz",
+      "compression": "gzip",
+      "compressed_size": 662,
+      "patches": []
+    },
+    {
+      "path": "web/dist/track.html",
+      "sha256": "35684d2fbd04fafc4202d8b6c305ebef1bf2ea75bd82466c91f452697359cc2b",
+      "size": 2636,
+      "mode": "0644",
+      "service": "",
+      "url": "blobs/35684d2fbd04fafc4202d8b6c305ebef1bf2ea75bd82466c91f452697359cc2b.gz",
+      "compression": "gzip",
+      "compressed_size": 1370,
+      "patches": []
+    }
+  ],
+  "target": "mtkmbox-opi5plus-bookworm-v2",
+  "signature_alg": "ed25519",
+  "signature": "da97e5d14fe52c7fddea326c5f3ca67deea98fb7bf0ad08eaac5d9173e736f895f3a08b41b75cd6e2f64c21536bc5a251fc2f65ff9bff89b93653f3f198d650c"
+}
