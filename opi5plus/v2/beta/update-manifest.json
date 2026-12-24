@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "version": "1.0.6-rc7",
+  "version": "1.0.7-rc8",
   "channel": "beta",
   "arch": "linux-arm64",
-  "released_at": "2026-12-24T11:59:07Z",
-  "release_notes": "RC7 预发布版。更新人物和小车模型，人物默认远景，可自由走近，Shift 加速，H 隐藏中心点。修复天空黑块。含总览调节和模型镜像下载。应用更新保留设置，不改变 SSH 权限。RC4 或更早系统如需配对后完整免密 sudo，请备份并重新烧录 RC7。请先暂停任务，更新后刷新网页。",
+  "released_at": "2026-12-24T12:03:17Z",
+  "release_notes": "RC8 预发布版。总览默认展开更多移动参数，保留规则和开关状态。含人物远景、自由机位、H 隐藏中心点、小车测试与模型镜像下载。应用更新不改变 SSH 权限。RC4 或更早系统如需配对后完整免密 sudo，请备份并重刷 RC8。先暂停任务，更新后刷新网页。",
   "files": [
     {
       "path": "bin/aiyolo-ctl",
@@ -73,25 +73,25 @@
       "patches": []
     },
     {
-      "path": "web/dist/assets/index-CYI0NFu5.css",
-      "sha256": "4743098d5ed862a0350ff5b2d42f976091d11e3fa9623d1baf754ce7ccb854e3",
+      "path": "web/dist/assets/index-BPZ1mPXI.css",
+      "sha256": "299db71be66455bd7fec087f159c38452d0efbff32a4280d615bbde6feccc977",
       "size": 31780,
       "mode": "0644",
       "service": "",
-      "url": "blobs/4743098d5ed862a0350ff5b2d42f976091d11e3fa9623d1baf754ce7ccb854e3.gz",
+      "url": "blobs/299db71be66455bd7fec087f159c38452d0efbff32a4280d615bbde6feccc977.gz",
       "compression": "gzip",
       "compressed_size": 7568,
       "patches": []
     },
     {
-      "path": "web/dist/assets/index-CuG5xo6f.js",
-      "sha256": "ecc50ed4f909ed749a5929c967ee57f25c21cdb3d57713401563509a14a9dc11",
-      "size": 284845,
+      "path": "web/dist/assets/index-DxctodmJ.js",
+      "sha256": "095a6c11adda355019ba25d26232aa11c7ab27f0215881308b43f36576607b26",
+      "size": 284833,
       "mode": "0644",
       "service": "",
-      "url": "blobs/ecc50ed4f909ed749a5929c967ee57f25c21cdb3d57713401563509a14a9dc11.gz",
+      "url": "blobs/095a6c11adda355019ba25d26232aa11c7ab27f0215881308b43f36576607b26.gz",
       "compression": "gzip",
-      "compressed_size": 93491,
+      "compressed_size": 93485,
       "patches": []
     },
     {
@@ -118,13 +118,13 @@
     },
     {
       "path": "web/dist/index.html",
-      "sha256": "c1b042af2e3515730279b1a96b712ef013faea336aeb51c4e07d6dc6a8e30662",
+      "sha256": "61311099ad2aeab99967855ca8d23eae2880daa9f2fc41689cea649a1b57afd9",
       "size": 686,
       "mode": "0644",
       "service": "",
-      "url": "blobs/c1b042af2e3515730279b1a96b712ef013faea336aeb51c4e07d6dc6a8e30662.gz",
+      "url": "blobs/61311099ad2aeab99967855ca8d23eae2880daa9f2fc41689cea649a1b57afd9.gz",
       "compression": "gzip",
-      "compressed_size": 407,
+      "compressed_size": 406,
       "patches": []
     },
     {
@@ -158,18 +158,10 @@
       "url": "blobs/b24d31aee542be92a2fea94a54b270435ac6c209b89b76091f1a8ebc6e8cb43d.gz",
       "compression": "gzip",
       "compressed_size": 1416,
-      "patches": [
-        {
-          "from_sha256": "183a203672b9a66f4b41816c4fad079515b24197bef59fca51fe272ae77f58d5",
-          "format": "chunk_delta_v1",
-          "url": "patches/183a203672b9_to_b24d31aee542.cdelta",
-          "size": 728,
-          "patch_sha256": "ab3dceaf5100062d3956cea6ce5ca333a077fff554a4a9427c8a7abdddb57e39"
-        }
-      ]
+      "patches": []
     }
   ],
   "target": "mtkmbox-opi5plus-bookworm-v2",
   "signature_alg": "ed25519",
-  "signature": "c13b4d997710d04a0a0c272d504e1894479956e56b6143d23e3aa0babca3ef08ce52b8c3e0c64df0dd1f6822fef2d5846a0976bd37357bba277b686d421fe803"
+  "signature": "343d143c848513eb413e5e411802523150c8c0b75347f50e0765218b3bc836fb001932001c1b6631ecc5fcc0f3fbe6ec09edcc7994579fa899b80649543ea602"
 }
