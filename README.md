@@ -2,6 +2,8 @@
 
 适用于 **Orange Pi 5 Plus 4GB**。推荐配合 **Mt血手真透传盒子** 使用。
 
+**[查看算力盒子系统源码](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO)**　·　[下载源码 ZIP](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/archive/refs/heads/main.zip)　·　[编译与适配指南](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO#linux)　·　[AI 安装提示词](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/AI-INSTALL.txt)
+
 ## 下载系统镜像
 
 **[下载 v1.0.7-rc8 客户镜像 ZIP（约 899 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.7-rc8/MTKMBOX-OrangePi5Plus-Bookworm-1.0.7-rc8.zip)**　·　[发布说明](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.7-rc8)　·　[更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.7-rc8/CHANGELOG.txt)　·　[全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
@@ -12,7 +14,7 @@
 >
 > RC1 和使用稳定通道的 RC2、v1.0.1 如要体验 RC8，请用备用卡烧录完整镜像。烧录会清空目标卡。请勿自行更换更新源。
 
-下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.7-rc8.zip`。GitHub 自动生成的 Source code 包不能烧卡。
+下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.7-rc8.zip`。本仓库 Releases 中自动生成的 **Source code** 只包含发布文件。需要编译应用时，请使用顶部的系统源码链接。
 
 | 项目 | 说明 |
 | --- | --- |
@@ -20,6 +22,17 @@
 | 存储卡 | 建议使用 32 GB microSD 卡 |
 | 解压内容 | 系统镜像 `.img`、快速上手说明 `START-HERE.txt`、更新日志 `CHANGELOG.txt`、镜像校验值 `IMAGE-SHA256.txt` |
 | 模型 | 未预装模型。可导入适配 RK3588 的 `.rknn`，或在板端转换可信来源的 `.pt` 和 `.onnx` |
+
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/main/docs/images/qq-group.png" width="156" alt="MTKMBOX QQ 交流群二维码"></td>
+    <td>
+      <strong>QQ 交流群</strong> <code>488657333</code><br>
+      用手机 QQ 扫码或搜索群号加入。<br>
+      欢迎交流系统安装、开发板适配和二次开发。
+    </td>
+  </tr>
+</table>
 
 ## 首次使用
 

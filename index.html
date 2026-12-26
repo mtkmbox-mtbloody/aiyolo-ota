@@ -8,6 +8,14 @@
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; color: #1f2937; line-height: 1.6; }
     code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; word-break: break-all; }
     .card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+    .community { display: flex; align-items: center; gap: 20px; }
+    .community img { flex: none; width: 156px; height: auto; }
+    .community p { margin: 4px 0 12px; }
+    .community p:last-child { margin-bottom: 0; }
+    @media (max-width: 540px) {
+      .community { flex-direction: column; gap: 12px; text-align: center; }
+      .community img { order: 1; }
+    }
   </style>
 </head>
 <body>
@@ -18,6 +26,15 @@
     <p>新卡已包含本次全部更新。尚待新卡实板验收。烧录会清空目标卡，建议先备份并使用备用卡。</p>
     <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.7-rc8/MTKMBOX-OrangePi5Plus-Bookworm-1.0.7-rc8.zip">下载 RC8 镜像（约 899 MiB）</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.7-rc8">发布说明与校验值</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota#首次使用">首次使用说明</a></p>
   </div>
+  <section class="card community" aria-label="系统源码与 QQ 交流群">
+    <img src="https://raw.githubusercontent.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/main/docs/images/qq-group.png" width="156" height="160" alt="MTKMBOX QQ 交流群二维码" referrerpolicy="no-referrer" />
+    <div>
+      <strong><a href="https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO">查看算力盒子系统源码</a></strong>
+      <p><a href="https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/archive/refs/heads/main.zip">下载源码 ZIP</a> · <a href="https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO#linux">编译与适配指南</a> · <a href="https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/AI-INSTALL.txt">AI 安装提示词</a></p>
+      <strong>QQ 交流群</strong> <code>488657333</code>
+      <p>用手机 QQ 扫码或搜索群号加入，交流系统安装、开发板适配和二次开发。</p>
+    </div>
+  </section>
   <h2>RC8 更新日志</h2>
   <p>3D 人物改用骨骼步行动画，小车换成四门轿车。人物默认使用与小车相同的远景比例。W、A、S、D 自由移动，Shift 加速，R 复位。可调中心点不透明度，H 切换显隐。修复远景天空黑块。总览默认展开“更多移动参数”，可手动收起，已保存的开关和参数保持不变。新增总览移动参数、自适应提前量和串口诊断。YOLOv8n 权重与 COCO128 校准包仅通过第三方镜像 gh-proxy.com 下载，显示速度和进度，校验通过后在盒子本地转换。</p>
   <p>新卡默认关闭 SSH。配对后授权电脑具有完整免密 sudo，可读取网络凭据、配置和模型。授权重启后保留，仅授权可信电脑。使用后可关闭并撤销授权，已执行的操作不会自动撤回。</p>
