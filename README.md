@@ -2,26 +2,25 @@
 
 适用于 **Orange Pi 5 Plus 4GB**。推荐配合 **Mt血手真透传盒子** 使用。
 
-**[下载 RC9 系统镜像 ZIP（876.9 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.8-rc9/MTKMBOX-OrangePi5Plus-Bookworm-1.0.8-rc9.zip)** · [发布说明与校验值](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.8-rc9) · [快速上手](#首次使用)
+**[下载 RC10 系统镜像 ZIP（876.9 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.9-rc10/MTKMBOX-OrangePi5Plus-Bookworm-1.0.9-rc10.zip)** · [发布说明与校验值](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.9-rc10) · [快速上手](#首次使用)
 
 MTKMBOX · © MT血手哥 · [www.mtkmbox.com](https://www.mtkmbox.com)
 
-## RC10 应用已可在线更新
+## 下载系统镜像
 
-**RC10 完整镜像还在上传，下面的烧卡包仍为 RC9。** 原厂 RC9 及更早系统的 HDMI IN 上限仍为 256 B。若需完整复刻 384 B 或 512 B，请保留现有卡，等待 RC10 完整镜像。
+**RC10 预发布版尚未实板验收，请保留原卡。**
 
-RC3 至 RC9 的 beta 用户可在「网络与系统 → 系统 → 软件更新」检查 1.0.9-rc10。标准 RC9 约下载 3.09 MB。新应用显示 EDID 原件长度和驱动上限，加入校验、换屏与恢复保护。保留模型、规则和网络设置。安装前请保存临时数据、暂停任务并保持供电。stable 通道保持不变。
+**完整镜像含四块 EDID 内核。** 原版 RC9 及更早系统只更新应用后，HDMI IN 仍限 256 B。需要完整复刻 384 B 或 512 B 时，请用备用卡烧录 RC10 完整镜像。 在「硬件 → HDMI 输入」可分别核对原件长度与驱动上限。[查看接线、核验与 Windows 比对工具](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/opi5plus-v1.0.9-rc10/docs/EDID4.md)。
 
-## 下载 RC9 系统镜像
+**beta OTA 更新应用。** 标准 RC9 下载约 3.09 MB。页面会提示超出容量的原因，支持完整预览、写前核验和恢复保护。新卡已包含更新，实验性软件环出默认关闭。
 
-**RC9 是预发布版，尚未实板验收。** RC9 完整镜像包含实验性 HDMI 软件环出，默认关闭。新卡可在初始化后在线升级应用。
+- RC3 至 RC9 的 beta 用户可直接在线更新应用。模型、规则和网络等长期设置保留，更新或重启可能清空临时数据。
+- 应用更新不改变 SSH 权限。RC4 或更早系统如需授权后完整免密 sudo，请用备用卡烧录 RC10。RC5 及后续系统无需为此重刷。
+- stable 通道不变。RC1 和使用稳定通道的 RC2、v1.0.1 如要试用 RC10，请用备用卡烧录，勿自行更换更新源。
 
-- 应用更新不改变 SSH 权限。RC4 或更早系统如需授权后完整免密 sudo，请用备用卡烧录 RC9。RC5 及后续系统无需为此重刷。
-- stable 通道不变。RC1 和使用稳定通道的 RC2、v1.0.1 如要试用 RC9，请用备用卡烧录，勿自行更换更新源。
+[RC10 更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.9-rc10/CHANGELOG.txt) · [RC9 历史版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.8-rc9) · [全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
 
-[RC9 更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.8-rc9/CHANGELOG.txt) · [RC8 历史版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.7-rc8) · [全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
-
-下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.8-rc9.zip`。本仓库自动生成的 **Source code** 只包含发布文件，无法烧卡。编译应用请使用以下源码入口。
+下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.9-rc10.zip`。本仓库自动生成的 **Source code** 只包含发布文件，无法烧卡。编译应用请使用以下源码入口。
 
 **[查看算力盒子系统源码](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO)**　·　[下载源码 ZIP](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/archive/refs/heads/main.zip)　·　[编译与适配指南](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO#linux)　·　[AI 安装提示词](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/AI-INSTALL.txt)
 
@@ -56,7 +55,7 @@ RC3 至 RC9 的 beta 用户可在「网络与系统 → 系统 → 软件更新�
 
 管理页使用 HTTP，请仅在可信局域网中配对和管理，不要将管理端口映射到公网。请仅在获授权的设备和网络中合法合规使用，尊重他人隐私。
 
-## RC9 新增软件环出
+## HDMI 软件环出（延续 RC9 功能）
 
 用手机打开管理页，核对「正在输出」状态和实际画面。输出 Hz 表示时序，环出 FPS 表示实际完成的显示提交帧率。额外时延、高刷新率和颜色表现均待实板验收。详见[接线与排查指南](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/docs/HDMI_LOOPOUT.md)。
 
