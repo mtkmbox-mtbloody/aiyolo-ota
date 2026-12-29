@@ -25,9 +25,14 @@
 <body>
   <h1>MTKMBOX 算力盒子</h1>
   <p>Orange Pi 5 Plus 4GB · 推荐配合 Mt血手真透传盒子使用</p>
+  <section class="card">
+    <strong>RC10 应用更新 · beta 通道</strong>
+    <p>RC3 至 RC9 的 beta 用户可在「网络与系统 → 系统 → 软件更新」检查 1.0.9-rc10。标准 RC9 约下载 3.09 MB。新版增加显示器信息长度、驱动容量提示与恢复保护。</p>
+    <p><strong>RC10 完整镜像还在上传，下方是 RC9。</strong>旧卡在线更新后 HDMI IN 仍限 256 B。需要完整复刻 384 B 或 512 B 的用户请保留原卡，等待新镜像。</p>
+  </section>
   <div class="card">
     <strong>v1.0.8-rc9 统一版镜像 · 预发布</strong>
-    <p>RC9 尚未实板验收。新卡已包含本次应用更新。烧录会清空目标卡，建议先备份并使用备用卡。</p>
+    <p>RC9 尚未实板验收。新卡初始化后可在线更新应用。烧录会清空目标卡，建议先备份并使用备用卡。</p>
     <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.8-rc9/MTKMBOX-OrangePi5Plus-Bookworm-1.0.8-rc9.zip">下载 RC9 镜像（876.9 MiB）</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.8-rc9">发布说明与校验值</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota#首次使用">首次使用说明</a></p>
   </div>
   <section class="card community" aria-label="系统源码与 QQ 交流群">
@@ -40,13 +45,13 @@
     </div>
   </section>
   <h2>RC9 新增 HDMI 软件环出</h2>
-  <p>RC9 完整镜像和 beta 应用更新均包含实验性 HDMI 软件环出，默认关闭。原 RC8 烧卡包不含此功能。</p>
+  <p>RC9 镜像及更新后的应用均包含实验性 HDMI 软件环出，默认关闭。原 RC8 烧卡包不含此功能。</p>
   <p>首次在可信局域网设置管理员密码并完成实体配对。先留空 HDMI IN，单屏接板上一个 HDMI OUT，按提示完成 EDID 核验。</p>
   <p>保留已核验的单台显示器接在板上一个 HDMI OUT，将电脑 HDMI 输出接到板上 HDMI IN，在「硬件 → HDMI 输入」开启「HDMI 软件环出」。环出显示整幅视频，无检测框，不传音频。切换会短暂中断采集。换屏前先关闭环出，确认输出停止后再换线。</p>
   <p>原有复制显示接法仍可用。实际时延、高刷新率和颜色表现待验收。<a href="https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/docs/HDMI_LOOPOUT.md">接线与排查指南</a></p>
   <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.8-rc9/CHANGELOG.txt">RC9 完整更新日志</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.8-rc9/START-HERE.txt">RC9 快速上手</a></p>
   <h2>已有设备如何升级</h2>
-  <p>RC3 至 RC8 的 beta 用户可直接在线更新应用。模型、规则和网络等长期设置保留，更新或重启可能清空临时数据。在“网络与系统 → 系统 → 软件更新”中检查更新。镜像已内置验签公钥，安装前请保存所需数据、暂停任务并保持供电。</p>
+  <p>RC3 至 RC9 的 beta 用户可直接在线更新应用。模型、规则和网络等长期设置保留，更新或重启可能清空临时数据。在“网络与系统 → 系统 → 软件更新”中检查更新。镜像已内置验签公钥，安装前请保存所需数据、暂停任务并保持供电。</p>
   <p>应用更新不改变 SSH 权限。RC4 或更早系统如需授权后完整免密 sudo，请用备用卡烧录 RC9。RC5 及后续系统无需为此重刷。</p>
   <p>stable 通道不变。RC1 和使用稳定通道的 RC2、v1.0.1 如要试用 RC9，请用备用卡烧录，勿自行更换更新源。</p>
   <p><a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.7-rc8">RC8 历史版本</a> · <a href="https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases">全部版本</a></p>
