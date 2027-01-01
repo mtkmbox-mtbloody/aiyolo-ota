@@ -2,25 +2,29 @@
 
 适用于 **Orange Pi 5 Plus 4GB**。推荐配合 **Mt血手真透传盒子** 使用。
 
-**[下载 RC10 系统镜像 ZIP（876.9 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.9-rc10/MTKMBOX-OrangePi5Plus-Bookworm-1.0.9-rc10.zip)** · [发布说明与校验值](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.9-rc10) · [快速上手](#首次使用)
+**[下载 RC11 系统镜像 ZIP（876.9 MiB）](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.10-rc11/MTKMBOX-OrangePi5Plus-Bookworm-1.0.10-rc11.zip)** · [发布说明与校验值](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.10-rc11) · [快速上手](#首次使用)
 
 MTKMBOX · © MT血手哥 · [www.mtkmbox.com](https://www.mtkmbox.com)
 
 ## 下载系统镜像
 
-**RC10 预发布版尚未实板验收，请保留原卡。**
+**RC11 预发布版尚未实板验收，请保留原卡。**
 
-**完整镜像含四块 EDID 内核。** 原版 RC9 及更早系统只更新应用后，HDMI IN 仍限 256 B。需要完整复刻 384 B 或 512 B 时，请用备用卡烧录 RC10 完整镜像。 在「硬件 → HDMI 输入」可分别核对原件长度与驱动上限。[查看接线、核验与 Windows 比对工具](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/opi5plus-v1.0.9-rc10/docs/EDID4.md)。
+**完整镜像含四块 EDID 内核。** 原版 RC9 及更早系统只更新应用后，HDMI IN 仍限 256 B。需要完整复刻 384 B 或 512 B 时，请用备用卡烧录 RC11 完整镜像。在「硬件 → HDMI 输入」可分别核对原件长度与驱动上限。[查看接线、核验与 Windows 比对工具](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/opi5plus-v1.0.10-rc11/docs/EDID4.md)。
 
-**beta OTA 更新应用。** 标准 RC9 下载约 3.09 MB。页面会提示超出容量的原因，支持完整预览、写前核验和恢复保护。新卡已包含更新，实验性软件环出默认关闭。
+**RC11 的新变化**　新装识别到 RK3588 时默认 3 线程并发、丢弃过期旧帧、推理不限帧。通用 YOLOv8n 需要手动下载和转换，固定为 320×320 INT8。自定义模型推荐先试 320×320。速度优先可试 160×160，小目标可能更容易漏检。
 
-- RC3 至 RC9 的 beta 用户可直接在线更新应用。模型、规则和网络等长期设置保留，更新或重启可能清空临时数据。
-- 应用更新不改变 SSH 权限。RC4 或更早系统如需授权后完整免密 sudo，请用备用卡烧录 RC10。RC5 及后续系统无需为此重刷。
-- stable 通道不变。RC1 和使用稳定通道的 RC2、v1.0.1 如要试用 RC10，请用备用卡烧录，勿自行更换更新源。
+**beta 应用更新**　标准 RC10 约下载 2.65 MB。已有设备在线升级后保留原设置。如需启用三线程，请到「检测 → 采集与性能」，选择 3 线程和「丢弃过期旧帧」，将「推理帧率上限」拉到最左侧并保存。
 
-[RC10 更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.9-rc10/CHANGELOG.txt) · [RC9 历史版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.8-rc9) · [全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
+如已启用 160×160 模型，回滚到 RC10 或更早版本前请先切回旧版支持的模型（例如 320×320）。回滚应用不会恢复模型和配置。
 
-下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.9-rc10.zip`。本仓库自动生成的 **Source code** 只包含发布文件，无法烧卡。编译应用请使用以下源码入口。
+- RC3 至 RC10 的 beta 用户可直接在线更新应用。模型、规则和网络等长期设置保留，更新或重启可能清空临时数据。
+- 应用更新不改变 SSH 权限。RC4 或更早系统如需授权后完整免密 sudo，请用备用卡烧录 RC11。RC5 及后续系统无需为此重刷。
+- stable 通道不变。RC1 和使用稳定通道的 RC2、v1.0.1 如要试用 RC11，请用备用卡烧录，勿自行更换更新源。
+
+[RC11 更新日志](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/download/opi5plus-v1.0.10-rc11/CHANGELOG.txt) · [RC10 历史版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases/tag/opi5plus-v1.0.9-rc10) · [全部版本](https://github.com/mtkmbox-mtbloody/aiyolo-ota/releases)
+
+下载文件名为 `MTKMBOX-OrangePi5Plus-Bookworm-1.0.10-rc11.zip`。本仓库自动生成的 **Source code** 只包含发布文件，无法烧卡。编译应用请使用以下源码入口。
 
 **[查看算力盒子系统源码](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO)**　·　[下载源码 ZIP](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/archive/refs/heads/main.zip)　·　[编译与适配指南](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO#linux)　·　[AI 安装提示词](https://github.com/mtkmbox-mtbloody/MTKMBOX-AI-RK3588-RK3576-VS680-YOLO/blob/main/AI-INSTALL.txt)
 

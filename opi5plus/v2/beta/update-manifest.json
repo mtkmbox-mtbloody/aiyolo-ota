@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0",
-  "version": "1.0.9-rc10",
+  "version": "1.0.10-rc11",
   "channel": "beta",
   "arch": "linux-arm64",
-  "released_at": "2026-12-29T14:45:11Z",
-  "release_notes": "RC10 预发布版｜旧系统在线更新后，HDMI IN 仍限 256 B。完整复刻 384 B／512 B 需在备用卡烧录 RC10 整包，原卡请保留。请到「硬件 → HDMI 输入」核对显示器原件长度和驱动写入上限。新增长 EDID 校验、超限提示、换屏及恢复保护，不截断原件。本次应用更新保留模型、规则、网络和 SSH 权限。安装前请保存临时数据、暂停任务并保持供电。新内核及整包尚待实板验收。",
+  "released_at": "2027-01-01T22:41:41Z",
+  "release_notes": "RC11 应用更新｜保留已有线程设置、模型、规则和网络。新装 RK3588 默认 3 线程、丢弃过期旧帧、推理不限帧。老用户可到「检测 → 采集与性能」手动选择并保存。模型库增加自定义 160×160 输入，建议优先试 320×320。通用 YOLOv8n 按需下载，保持 320×320。回滚旧版前先切换到旧版支持的模型。应用 OTA 不替换内核，旧系统的 256 B EDID 上限不变。请保存临时数据、暂停任务并保持供电。本版尚待实板验收。",
   "files": [
     {
       "path": "bin/aiyolo-ctl",
-      "sha256": "bf01d109958c48128a0ac9eda6a84bab38412bd4d6f192377f3c95d4e75ec385",
+      "sha256": "82ccf07cba5a7b0c95f4b837e7a8e58db45aeda0b6619a6e4fc785aa44541479",
       "size": 7012487,
       "mode": "0755",
       "service": "aiyolo-control",
-      "url": "blobs/bf01d109958c48128a0ac9eda6a84bab38412bd4d6f192377f3c95d4e75ec385.gz",
+      "url": "blobs/82ccf07cba5a7b0c95f4b837e7a8e58db45aeda0b6619a6e4fc785aa44541479.gz",
       "compression": "gzip",
-      "compressed_size": 2812459,
+      "compressed_size": 2812659,
       "patches": [
         {
-          "from_sha256": "57c96d17a7c465824f45899bea8383737e49efaaa87dd3b6e057ba22553f84de",
+          "from_sha256": "bf01d109958c48128a0ac9eda6a84bab38412bd4d6f192377f3c95d4e75ec385",
           "format": "chunk_delta_v1",
-          "url": "patches/57c96d17a7c4_to_bf01d109958c.cdelta",
-          "size": 1713465,
-          "patch_sha256": "817890267935b4d541030acd6ee7c7246603dedb98fc509ad67bb3455f205fab"
+          "url": "patches/bf01d109958c_to_82ccf07cba5a.cdelta",
+          "size": 1273343,
+          "patch_sha256": "876ae0f80616742c4192d58450b7ed579197e4424d5cbee13372a84919183241"
         }
       ]
     },
     {
       "path": "bin/aiyolo-helper",
-      "sha256": "73a00efb260e9c5da752978b1a804ce575068d67fbad6cee16cd419d4f04a4fe",
-      "size": 2852920,
+      "sha256": "962b9e35016d022961ee4e3a60f751f8f0c9a5b5e76b245726c56a74f9367627",
+      "size": 2919320,
       "mode": "0755",
       "service": "aiyolo-control",
-      "url": "blobs/73a00efb260e9c5da752978b1a804ce575068d67fbad6cee16cd419d4f04a4fe.gz",
+      "url": "blobs/962b9e35016d022961ee4e3a60f751f8f0c9a5b5e76b245726c56a74f9367627.gz",
       "compression": "gzip",
-      "compressed_size": 976754,
+      "compressed_size": 981515,
       "patches": []
     },
     {
@@ -49,13 +49,13 @@
     },
     {
       "path": "bin/aiyolo-vision",
-      "sha256": "6c279b951559411338b9364e2b0e901d97ca4d3d91f82bf3d887b89f28fcd55e",
+      "sha256": "4f8a0ceec139a4cc207253b180c6ff04b1a5787b5c97ed282282331e02af7c1b",
       "size": 593432,
       "mode": "0755",
       "service": "aiyolo-vision",
-      "url": "blobs/6c279b951559411338b9364e2b0e901d97ca4d3d91f82bf3d887b89f28fcd55e.gz",
+      "url": "blobs/4f8a0ceec139a4cc207253b180c6ff04b1a5787b5c97ed282282331e02af7c1b.gz",
       "compression": "gzip",
-      "compressed_size": 289590,
+      "compressed_size": 289618,
       "patches": []
     },
     {
@@ -81,25 +81,25 @@
       "patches": []
     },
     {
-      "path": "web/dist/assets/index-DNgTvs7D.js",
-      "sha256": "f5406d77005d8569e253eaa6a8fcb5752cb65d340e6095c94b7fada4038e6ac8",
-      "size": 298286,
+      "path": "web/dist/assets/index-CiYoI_pQ.js",
+      "sha256": "83996a602ca583c88b636b149324c97200736dc1d9d35b33f08abf3087744b3c",
+      "size": 299232,
       "mode": "0644",
       "service": "",
-      "url": "blobs/f5406d77005d8569e253eaa6a8fcb5752cb65d340e6095c94b7fada4038e6ac8.gz",
+      "url": "blobs/83996a602ca583c88b636b149324c97200736dc1d9d35b33f08abf3087744b3c.gz",
       "compression": "gzip",
-      "compressed_size": 98295,
+      "compressed_size": 98670,
       "patches": []
     },
     {
-      "path": "web/dist/assets/index-fqBysGUa.css",
-      "sha256": "e76cd241e0a73ff278f6e1f8eb6ffbdd828fd3913deeec73691f8542ff030019",
-      "size": 33300,
+      "path": "web/dist/assets/index-DT1mfPks.css",
+      "sha256": "7438913a5c8796fe95cc97a3806090bfecda9423513e1ab3740b0ef46d949e62",
+      "size": 33365,
       "mode": "0644",
       "service": "",
-      "url": "blobs/e76cd241e0a73ff278f6e1f8eb6ffbdd828fd3913deeec73691f8542ff030019.gz",
+      "url": "blobs/7438913a5c8796fe95cc97a3806090bfecda9423513e1ab3740b0ef46d949e62.gz",
       "compression": "gzip",
-      "compressed_size": 7815,
+      "compressed_size": 7826,
       "patches": []
     },
     {
@@ -126,20 +126,20 @@
     },
     {
       "path": "web/dist/index.html",
-      "sha256": "b99262eab28bb3bd1a784772dcde9db5762ad80004c2864d06e7a60826a4eb1d",
+      "sha256": "4dac97e9c53b5d74ac9292c4857c2f6c3b48a451c7fc0f6d5fcf73331d47af85",
       "size": 1760,
       "mode": "0644",
       "service": "",
-      "url": "blobs/b99262eab28bb3bd1a784772dcde9db5762ad80004c2864d06e7a60826a4eb1d.gz",
+      "url": "blobs/4dac97e9c53b5d74ac9292c4857c2f6c3b48a451c7fc0f6d5fcf73331d47af85.gz",
       "compression": "gzip",
       "compressed_size": 975,
       "patches": [
         {
-          "from_sha256": "3735f215a690e045c16eee5cc90a87e9345b7d26e78acb0cb2925781cc4ff3c2",
+          "from_sha256": "b99262eab28bb3bd1a784772dcde9db5762ad80004c2864d06e7a60826a4eb1d",
           "format": "chunk_delta_v1",
-          "url": "patches/3735f215a690_to_b99262eab28b.cdelta",
-          "size": 517,
-          "patch_sha256": "3a199a43900fc1ce73f632bea3f2472ea7574d16402f592731a464017075e8cc"
+          "url": "patches/b99262eab28b_to_4dac97e9c53b.cdelta",
+          "size": 511,
+          "patch_sha256": "828c9aa01bee9cf86181ed85782d15eddc59df754f53ed3143bad900fbeafea1"
         }
       ]
     },
@@ -179,5 +179,5 @@
   ],
   "target": "mtkmbox-opi5plus-bookworm-v2",
   "signature_alg": "ed25519",
-  "signature": "25a4ffd0283623c79fce6bb70e693f88e69a420b2a6796008432aba1aeb37b594b15bad74fd04a0c2d7f5f4652b365aa397fff18ad3183d6898c62d96b808008"
+  "signature": "8b04ab474057a962488c0df2397224e51515468082c5d04efd422073e7ae8ce26506788733a03365fbf222cefe9b6b9f2fcc045fd3d82637c321ba1f3517ae02"
 }
